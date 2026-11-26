@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хатыҥ мастаах Халбаакы</title>
+    <link rel="stylesheet" href="style.css">
+<
+</header></head>
+<body>
+
+     <header class="hero">
+    <div class="hero-content">
+        <h1>Хатыҥ мастаах Халбаакы</h1>
+        <p class="hero-subtitle">Географическая энциклопедия родного края</p>
+        <p>История, география и происхождение названий озёр и других объектов местности</p>
+        <a href="#catalog" class="hero-button">Изучить каталог</a>
+    </div>
+</header>
+<nav class="main-nav">
+    <a href="index.html">Главная</a>
+    <a href="history.html">Историческое происхождение</a>
+    <a href="materials.html">Дополнительные материалы</a>
+</nav>
+
+    <main>
+        
+
+        <section class="about" id="about">
+            <h2>О нашем крае</h2>
+            <p>
+                Халбаакы — село Вилюйского улуса Республики Саха (Якутия).
+                Этот проект посвящён изучению географии родного края,
+                его озёр и исторических географических названий.
+            </p>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <h2>Каталог топонимов</h2>
+            <p>Изучай географические названия Халбаакы.</p>
+
+           <input
+    type="text"
+    id="search"
+    placeholder="Поиск по названию..."
+>
+
+<select id="filter">
+    <option value="">Все районы</option>
+    <option value="Вокруг села Халбаакы (1)">Вокруг села</option>
+    <option value="Северо-западная часть (2)">Северо-западная часть</option>
+    <option value="Восточная часть (3)">Восточная часть</option>
+    <option value="Западная часть (4)">Западная часть</option>
+</select>
+
+<p id="count"></p>
+
+<div class="cards" id="cards"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Хатыҥ мастаах Халбаакы © 2026</p>
+        <p>Электронная географическая энциклопедия</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
